@@ -1,0 +1,28 @@
+<Project>
+	<PropertyGroup>
+		<!-- 指定C#版本为最新 -->
+		<LangVersion>latest</LangVersion>
+
+		<!-- 作者 -->
+		<Authors>ManTuoLuo</Authors>
+
+		<!-- 设定程序集输出路径 -->
+		<OutputPath>1.6\Assemblies\</OutputPath>
+		<AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+
+		<!-- 移动obj文件夹至Source下 -->
+		<BaseIntermediateOutputPath>Source\obj\</BaseIntermediateOutputPath>
+		<MSBuildProjectExtensionsPath>$(BaseIntermediateOutputPath)</MSBuildProjectExtensionsPath>
+
+		<!-- 指定公用路径 -->
+		<RimWorldRefDir>D:\Game\Steam\steamapps\common\RimWorld\RimWorldWin64_Data\Managed</RimWorldRefDir>
+		<WorkshopRefDir>D:\Game\Steam\steamapps\workshop\content\294100</WorkshopRefDir>
+	</PropertyGroup>
+
+	<!-- 默认不将引用程序集复制到本地 -->
+	<ItemDefinitionGroup>
+		<Reference>
+			<Private>False</Private>
+		</Reference>
+	</ItemDefinitionGroup>
+</Project>
