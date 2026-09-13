@@ -11,7 +11,7 @@
 			<li Class="PatchOperationAdd">
 				<xpath>/Defs/VREAndroids.AndroidConvertableGenesDef[defName="VREA_AndroidConvertableGenes"]</xpath>
 				<value>
-					<genes />
+					<genes/>
 				</value>
 			</li>
 		</operations>
