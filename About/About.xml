@@ -19,6 +19,11 @@
 			<displayName>Vanilla Races Expanded - Android</displayName>
 			<steamWorkshopUrl>steam://url/CommunityFilePage/2975771801</steamWorkshopUrl>
 		</li>
+		<li>
+			<packageId>vanillaracesexpanded.highmate</packageId>
+			<displayName>Vanilla Races Expanded - Highmate</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/2995385834</steamWorkshopUrl>
+		</li>
 	</modDependencies>
 	<loadAfter>
 		<li>brrainz.harmony</li>
@@ -26,7 +31,5 @@
 		<li>vanillaracesexpanded.android</li>
 		<li>vanillaracesexpanded.highmate</li>
 	</loadAfter>
-	<description>
-
-	</description>
+	<description/>
 </ModMetaData>
