@@ -1,24 +1,9 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 	<PropertyGroup>
-		<TargetFramework>net48</TargetFramework>
+		<TargetFramework>net10.0</TargetFramework>
 		<OutputType>Library</OutputType>
 	</PropertyGroup>
 	<ItemGroup>
-		<Reference Include="0Harmony">
-			<HintPath>$(WorkshopRefDir)\2009463077\Current\Assemblies\0Harmony.dll</HintPath>
-		</Reference>
-		<Reference Include="Assembly-CSharp">
-			<HintPath>$(RimWorldRefDir)\Assembly-CSharp.dll</HintPath>
-		</Reference>
-		<Reference Include="UnityEngine">
-			<HintPath>$(RimWorldRefDir)\UnityEngine.dll</HintPath>
-		</Reference>
-		<Reference Include="UnityEngine.CoreModule">
-			<HintPath>$(RimWorldRefDir)\UnityEngine.CoreModule.dll</HintPath>
-		</Reference>
-		<Reference Include="UnityEngine.IMGUIModule">
-			<HintPath>$(RimWorldRefDir)\UnityEngine.IMGUIModule.dll</HintPath>
-		</Reference>
 		<Reference Include="VanillaRacesExpanded-Fungoid">
 			<HintPath>$(WorkshopRefDir)\3042690053\1.6\Assemblies\VanillaRacesExpanded-Fungoid.dll</HintPath>
 		</Reference>
@@ -26,7 +11,7 @@
 			<HintPath>$(WorkshopRefDir)\2995385834\1.6\Assemblies\VanillaRacesExpandedHighmate.dll</HintPath>
 		</Reference>
 		<Reference Include="VREAndroids">
-			<HintPath>$(WorkshopRefDir)\2975771801\1.6\Assemblies\VREAndroids.dll</HintPath>
+			<HintPath>$(WorkshopRefDir)\2975771801\$(GameVersion)\Assemblies\VREAndroids.dll</HintPath>
 		</Reference>
 	</ItemGroup>
 </Project>

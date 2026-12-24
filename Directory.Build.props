@@ -6,18 +6,28 @@
 		<!-- 作者 -->
 		<Authors>ManTuoLuo</Authors>
 
+		<!-- 游戏版本 -->
+		<GameVersion>1.7</GameVersion>
+
 		<!-- 设定程序集输出路径 -->
-		<OutputPath>1.6\Assemblies\</OutputPath>
+		<OutputPath>$(GameVersion)\Assemblies\</OutputPath>
 		<AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+		<GenerateDependencyFile>false</GenerateDependencyFile>
 
 		<!-- 移动obj文件夹至Source下 -->
 		<BaseIntermediateOutputPath>Source\obj\</BaseIntermediateOutputPath>
 		<MSBuildProjectExtensionsPath>$(BaseIntermediateOutputPath)</MSBuildProjectExtensionsPath>
 
 		<!-- 指定公用路径 -->
-		<RimWorldRefDir>D:\Game\Steam\steamapps\common\RimWorld\RimWorldWin64_Data\Managed</RimWorldRefDir>
-		<WorkshopRefDir>D:\Game\Steam\steamapps\workshop\content\294100</WorkshopRefDir>
+		<RimWorldRefDir>..\..</RimWorldRefDir>
+		<WorkshopRefDir>..\..\..\..\workshop\content\294100</WorkshopRefDir>
 	</PropertyGroup>
+
+	<!-- 公有 NuGet 包引用 -->
+	<ItemGroup>
+		<PackageReference Include="Krafs.Rimworld.Ref" Version="1.7.*" PrivateAssets="All" />
+		<PackageReference Include="Lib.Harmony.Ref" Version="2.*" PrivateAssets="All" />
+	</ItemGroup>
 
 	<!-- 默认不将引用程序集复制到本地 -->
 	<ItemDefinitionGroup>

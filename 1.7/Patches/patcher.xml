@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<!--More Genes Patch-->
+	<Operation Class="PatchOperationSequence">
+		<success>Always</success>
+		<operations>
+			<li Class="PatchOperationTest">
+				<xpath>/Defs/VREAndroids.AndroidConvertableGenesDef[defName="VREA_AndroidConvertableGenes"]/genes</xpath>
+				<success>Invert</success>
+			</li>
+			<li Class="PatchOperationAdd">
+				<xpath>/Defs/VREAndroids.AndroidConvertableGenesDef[defName="VREA_AndroidConvertableGenes"]</xpath>
+				<value>
+					<genes/>
+				</value>
+			</li>
+		</operations>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>/Defs/VREAndroids.AndroidConvertableGenesDef[defName="VREA_AndroidConvertableGenes"]/genes</xpath>
+		<value>
+			<li>VRE_PerfectBody</li>
+			<li>Libido_High</li>
+			<li>VRE_LovinDependency</li>
+			<li>VRE_Distressed</li>
+			<li>PsychicBonding</li>
+			<li>VRE_Telepathy</li>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>/Defs/VREAndroids.AndroidGeneDef[defName="VREA_PresenceFirewall"]/biostatMet</xpath>
+		<value>
+			<biostatMet>12</biostatMet>
+		</value>
+	</Operation>
+</Patch>

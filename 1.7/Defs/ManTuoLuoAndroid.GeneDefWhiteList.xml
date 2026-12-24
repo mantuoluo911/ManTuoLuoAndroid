@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<ManTuoLuoAndroid.Defs.GeneDefWhiteList>
+		<defName>ManTuoLuoAndroid_WhiteList</defName>
+		<!-- 填写需要支持的外部基因的defName -->
+		<GeneDefNameList>
+			<li>VRE_PerfectBody</li>
+			<li>VRE_LovinDependency</li>
+			<li>VRE_Telepathy</li>
+		</GeneDefNameList>
+	</ManTuoLuoAndroid.Defs.GeneDefWhiteList>
+
+</Defs>
