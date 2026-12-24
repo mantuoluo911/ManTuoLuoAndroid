@@ -4,9 +4,6 @@
 		<OutputType>Library</OutputType>
 	</PropertyGroup>
 	<ItemGroup>
-		<Reference Include="VanillaRacesExpanded-Fungoid">
-			<HintPath>$(WorkshopRefDir)\3042690053\1.6\Assemblies\VanillaRacesExpanded-Fungoid.dll</HintPath>
-		</Reference>
 		<Reference Include="VanillaRacesExpandedHighmate">
 			<HintPath>$(WorkshopRefDir)\2995385834\1.6\Assemblies\VanillaRacesExpandedHighmate.dll</HintPath>
 		</Reference>
