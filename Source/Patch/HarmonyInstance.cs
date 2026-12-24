@@ -2,18 +2,11 @@
 using HarmonyLib;
 using System.Reflection;
 
-namespace ManTuoLuoAndroid.Patch
+namespace ManTuoLuoAndroid.Patch;
+
+//Setting the Harmony instance
+[StaticConstructorOnStartup]
+public class Main
 {
-
-    //Setting the Harmony instance
-    [StaticConstructorOnStartup]
-    public class Main
-    {
-        static Main()
-        {
-            var harmony = new Harmony("ManTuoLuo.ManTuoLuoAndroid");
-            harmony.PatchAll(Assembly.GetExecutingAssembly());
-        }
-    }
-
+    static Main() => new Harmony("ManTuoLuo.ManTuoLuoAndroid").PatchAll(Assembly.GetExecutingAssembly());
 }
